@@ -1,0 +1,141 @@
+<!-- MOBILE DRAWER -->
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="toggleMobileMenu(false)"></div>
+<aside class="mobile-drawer" id="mobileDrawer" aria-label="Навигация по порталу">
+  <div class="drawer-header">
+    <a href="./index.html" class="logo-wrap">
+      <span class="logo-text">Gorod<span>48</span>.ru</span>
+      <span class="age-badge">16+</span>
+    </a>
+    <button class="icon-btn" onclick="toggleMobileMenu(false)" aria-label="Закрыть меню">✕</button>
+  </div>
+
+  <div class="drawer-section">
+    <div class="drawer-section-title">Главные материалы выпуска</div>
+    <a href="./malibu-parking.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Происшествия</span>
+      В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья
+    </a>
+    <a href="./medvedev-dacha.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Спорт</span>
+      В Липецке местный житель разгромил Даниила Медведева со счётом 6:0, 6:0 после четырёхчасовых «переговоров» на даче
+    </a>
+    <a href="./zeleny-ostrov.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Общество • Суд</span>
+      Липчанин отдал 42 532 рубля 50 копеек за 34 минуты одиночества на Зеленом острове и подал иск на 4 млрд
+    </a>
+    <a href="./olesya-kabachok.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Общество</span>
+      В Липецке дачница вывела морозостойкий гигантский кабачок. Горожане в панике, специалисты кивают на НЛМК
+    </a>
+    <a href="./matvey-mayor.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Политика</span>
+      В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром. В кулуарах его уличили в низкой квалификации
+    </a>
+    <a href="./galina-lyzhi.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Общество • Видео</span>
+      «Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины набрал тысячи просмотров в сети
+    </a>
+    <a href="./index.html" class="drawer-story-link">
+      <span class="drawer-story-cat">Лента портала</span>
+      Все новости Липецка и области →
+    </a>
+  </div>
+
+  <div class="drawer-section">
+    <div class="drawer-section-title">Рубрики</div>
+    <div class="drawer-cats">
+      <a href="./index.html">Все новости</a>
+      <a href="./malibu-parking.html">Происшествия</a>
+      <a href="./medvedev-dacha.html">Спорт</a>
+      <a href="./olesya-kabachok.html">Общество</a>
+      <a href="./matvey-mayor.html">Политика</a>
+      <a href="./galina-lyzhi.html">Видео</a>
+    </div>
+  </div>
+</aside>
+
+<!-- TOP HEADER -->
+<header class="top-header">
+  <div class="container top-header-inner">
+    <div class="header-left">
+      <button class="icon-btn" onclick="toggleMobileMenu(true)" aria-label="Меню">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="./index.html" class="logo-wrap" title="На главную Gorod48.ru">
+        <span class="logo-text">Gorod<span>48</span>.ru</span>
+        <span class="age-badge">16+</span>
+      </a>
+
+      <div class="rates">
+        <span>$82,19 ↑</span>
+        <span>€90,34 ↑</span>
+      </div>
+
+      <span class="weather-badge">Липецк -3°C</span>
+    </div>
+
+    <div class="header-right">
+      <a href="./index.html" class="social-link" title="Все новости">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- SUB NAVIGATION -->
+<nav class="sub-nav">
+  <div class="container sub-nav-list">
+    <a href="./index.html" data-nav-rubric="Все новости">Все новости</a><span class="dot">•</span>
+    <a href="./galina-lyzhi.html" data-nav-rubric="Видео">Видео</a><span class="dot">•</span>
+    <a href="./olesya-kabachok.html" data-nav-rubric="Общество">Общество</a><span class="dot">•</span>
+    <a href="./malibu-parking.html" data-nav-rubric="Происшествия">Происшествия</a><span class="dot">•</span>
+    <a href="./medvedev-dacha.html" data-nav-rubric="Спорт">Спорт</a><span class="dot">•</span>
+    <a href="./matvey-mayor.html" data-nav-rubric="Политика">Политика</a><span class="dot">•</span>
+    <a href="./zeleny-ostrov.html" class="nav-green" data-nav-rubric="Суды и право">Суды и право</a>
+  </div>
+</nav>
+
+<!-- TOP CROSS-LINK STRIP -->
+<section class="hot-strip" id="hotStrip" aria-label="Главные новости Липецка">
+  <div class="container hot-strip-inner">
+    <div class="hot-label"><span class="hot-dot"></span>Главное</div>
+
+    <a href="./malibu-parking.html" class="hot-card">
+      <div class="hot-card-title">В Липецке на парковке ТРЦ «Малибу» избили и облили акварелью гостя из Ставрополья</div>
+      <div class="hot-card-meta"><span>Происшествия</span><span>сегодня, 12:18</span></div>
+    </a>
+
+    <a href="./medvedev-dacha.html" class="hot-card">
+      <div class="hot-card-title">Липчанин разгромил Даниила Медведева со счётом 6:0, 6:0 после четырёхчасовых «переговоров» на даче</div>
+      <div class="hot-card-meta"><span>Спорт</span><span>сегодня, 13:20</span></div>
+    </a>
+
+    <a href="./zeleny-ostrov.html" class="hot-card">
+      <div class="hot-card-title">Липчанин отдал 42 532 рубля за 34 минуты одиночества на Зеленом острове и подал иск на 4 млрд</div>
+      <div class="hot-card-meta"><span>Общество</span><span>сегодня, 10:41</span></div>
+    </a>
+
+    <a href="./olesya-kabachok.html" class="hot-card">
+      <div class="hot-card-title">В Липецке дачница вывела морозостойкий гигантский кабачок. Специалисты кивают на НЛМК</div>
+      <div class="hot-card-meta"><span>Общество</span><span>сегодня, 15:10</span></div>
+    </a>
+
+    <a href="./matvey-mayor.html" class="hot-card">
+      <div class="hot-card-title">В Липецке кандидат в горсовет из-за сбоя системы на 63 минуты стал мэром</div>
+      <div class="hot-card-meta"><span>Политика</span><span>сегодня, 14:05</span></div>
+    </a>
+
+    <a href="./galina-lyzhi.html" class="hot-card">
+      <div class="hot-card-title">«Лыжи не имеют тормозов»: клип про экстремальный спуск липчанки Галины набрал тысячи просмотров</div>
+      <div class="hot-card-meta"><span>Видео • Общество</span><span>вчера, 18:15</span></div>
+    </a>
+  </div>
+</section>
