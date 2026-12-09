@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЗАГОЛОВОК СТАТЬИ — Ogorod48 Face News (Пародия)</title>
+  <meta name="description" content="Сатирический вымысел (Пародия). КРАТКИЙ ЛИД — Ogorod48 Face News.">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ogorod48 Face News (Пародия)">
+  <meta property="og:title" content="ЗАГОЛОВОК СТАТЬИ (Пародия)">
+  <meta property="og:description" content="Сатирический вымысел (Пародия). КРАТКИЙ ЛИД — Ogorod48 Face News.">
+  <meta property="og:image" content="./media/logo-ogorod48.png">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<!-- Укажите имя этого файла в data-slug и код рубрики (society|incidents|sport|politics|video|law) в data-rubric -->
+<body data-page="article" data-slug="new-article.html" data-rubric="society">
+
+  <div data-component="header"></div>
+
+  <main class="ogorod-container ogorod-layout">
+    <aside class="ogorod-sidebar" data-component="sidebar" aria-label="Лента сатирических материалов"></aside>
+
+    <article class="ogorod-article">
+      <div data-component="article-meta"></div>
+
+      <h1 class="ogorod-article__title">ЗАГОЛОВОК СТАТЬИ</h1>
+
+      <div data-component="satire-banner" data-position="top"></div>
+
+      <p class="ogorod-article__lead">
+        Краткий лид (вводный абзац новости).
+      </p>
+
+      <div class="ogorod-media">
+        <img src="./media/photo.jpg" alt="Описание изображения" class="ogorod-media__img">
+        <div class="ogorod-media__caption">
+          <span>Подпись к фотографии.</span>
+          <span class="ogorod-media__watermark">Ogorod48 Face News • вымысел</span>
+        </div>
+      </div>
+
+      <div class="ogorod-article__body" id="ogorodArticleBody">
+        <p>Первый абзац основного текста.</p>
+
+        <aside class="ogorod-callout">
+          <div class="ogorod-callout__label">Читайте также в рубрике «Общество»</div>
+          <a href="./timur-ford.html" class="ogorod-callout__link">
+            Липчанин побил мировой рекорд по беспрерывной езде, проведя 84 часа за рулём «Форда» →
+          </a>
+        </aside>
+
+        <p>Второй абзац основного текста.</p>
+      </div>
+
+      <div data-component="article-tags"></div>
+      <div data-component="related"></div>
+      <div data-component="satire-banner" data-position="bottom"></div>
+
+      <section class="ogorod-comments" aria-label="Вымышленные комментарии">
+        <div class="ogorod-comments__header">Комментарии (1)</div>
+        <div class="ogorod-comments__notice">Комментарии ниже являются частью художественного вымысла и сатирического оформления проекта.</div>
+
+        <div class="ogorod-comments__item">
+          <div class="ogorod-comments__top">
+            <span class="ogorod-comments__author">Липчанин48</span>
+            <span class="ogorod-comments__time">5 минут назад</span>
+          </div>
+          <div class="ogorod-comments__text">Текст вымышленного комментария.</div>
+          <div class="ogorod-comments__votes">
+            <span class="ogorod-comments__plus">+15</span>
+            <span class="ogorod-comments__minus">0</span>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <div data-component="footer"></div>
+
+  <noscript>
+    <div class="ogorod-noscript-legal">
+      <div class="ogorod-container">
+        <strong>Ogorod48 Face News (0% ПРАВДЫ • ПАРОДИЯ):</strong> Внимание! Сайт является художественной пародией и сатирическим проектом (п. 4 ст. 1274 ГК РФ). Все материалы, имена и события вымышлены, любые совпадения с реальными людьми, организациями и СМИ случайны. Проект носит исключительно некоммерческий характер и не имеет отношения к официальному порталу Gorod48.ru.
+      </div>
+    </div>
+  </noscript>
+
+  <script src="./data/site-config.js"></script>
+  <script src="./data/articles.js"></script>
+  <script src="./components/header.js"></script>
+  <script src="./components/sidebar.js"></script>
+  <script src="./components/article-parts.js"></script>
+  <script src="./components/related.js"></script>
+  <script src="./components/footer.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
